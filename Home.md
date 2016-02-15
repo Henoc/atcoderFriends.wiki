@@ -1,8 +1,10 @@
 てきとーに解いていくんやで
 ```
 .
-├── README.md   特に意味は無いREADME
-└── ddpcElim    DDPC予選
+├── README.md                何の意味もないREADME
+├── codeFestival2014ElimB    CODE FESTIVAL 2014 予選B
+└── ddpcElim                 DDPC予選
+
 ```
 
 # DDPC予選
